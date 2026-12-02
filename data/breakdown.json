@@ -2,32 +2,32 @@
   "by_set": [
     {
       "set": "Radiance",
-      "value_eur": 643.73,
-      "pct": 50.2,
+      "value_eur": 607.2,
+      "pct": 48.8,
       "variants": 195
     },
     {
       "set": "Origins",
-      "value_eur": 303.77,
-      "pct": 23.7,
+      "value_eur": 301.82,
+      "pct": 24.3,
       "variants": 314
     },
     {
       "set": "Spiritforged",
-      "value_eur": 139.3,
-      "pct": 10.9,
+      "value_eur": 138.72,
+      "pct": 11.1,
       "variants": 234
     },
     {
       "set": "Unleashed",
-      "value_eur": 111.08,
-      "pct": 8.7,
+      "value_eur": 112.52,
+      "pct": 9.0,
       "variants": 205
     },
     {
       "set": "Vendetta",
-      "value_eur": 77.67,
-      "pct": 6.1,
+      "value_eur": 77.22,
+      "pct": 6.2,
       "variants": 160
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "set": "Proving Grounds",
-      "value_eur": 0.47,
+      "value_eur": 0.43,
       "pct": 0.0,
       "variants": 1
     }
@@ -58,40 +58,40 @@
   "by_rarity": [
     {
       "rarity": "Showcase",
-      "value_eur": 568.29,
-      "pct": 44.3,
+      "value_eur": 528.37,
+      "pct": 42.5,
       "variants": 18
     },
     {
       "rarity": "Rare",
-      "value_eur": 228.34,
-      "pct": 17.8,
+      "value_eur": 230.7,
+      "pct": 18.5,
       "variants": 269
     },
     {
-      "rarity": "Common",
-      "value_eur": 177.36,
-      "pct": 13.8,
-      "variants": 440
-    },
-    {
       "rarity": "Uncommon",
-      "value_eur": 175.42,
-      "pct": 13.7,
+      "value_eur": 175.35,
+      "pct": 14.1,
       "variants": 368
     },
     {
+      "rarity": "Common",
+      "value_eur": 170.02,
+      "pct": 13.7,
+      "variants": 440
+    },
+    {
       "rarity": "Epic",
-      "value_eur": 133.02,
-      "pct": 10.4,
+      "value_eur": 139.88,
+      "pct": 11.2,
       "variants": 38
     }
   ],
   "surplus": {
     "variants": 621,
-    "value_eur": 448.37,
-    "sale_eur": 462.34,
-    "review": 67,
+    "value_eur": 428.27,
+    "sale_eur": 461.83,
+    "review": 73,
     "rule": {
       "base": "avg7",
       "undercut_eur": 0.01,

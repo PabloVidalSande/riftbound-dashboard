@@ -1,10 +1,18 @@
 [
   {
+    "variant_number": "UNL-179-Foil",
+    "name": "Rift Herald",
+    "set": "Unleashed",
+    "old_usd": 8.67,
+    "new_usd": 12.42,
+    "pct": 43.3
+  },
+  {
     "variant_number": "SFD-139-Foil",
     "name": "Edge of Night",
     "set": "Spiritforged",
-    "old_usd": 3.35,
-    "new_usd": 2.45,
-    "pct": -26.9
+    "old_usd": 2.45,
+    "new_usd": 3.19,
+    "pct": 30.2
   }
 ]
