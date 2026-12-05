@@ -2,32 +2,32 @@
   "by_set": [
     {
       "set": "Radiance",
-      "value_eur": 607.2,
-      "pct": 48.8,
+      "value_eur": 623.36,
+      "pct": 49.5,
       "variants": 195
     },
     {
       "set": "Origins",
-      "value_eur": 301.82,
-      "pct": 24.3,
+      "value_eur": 299.67,
+      "pct": 23.8,
       "variants": 314
     },
     {
       "set": "Spiritforged",
-      "value_eur": 138.72,
-      "pct": 11.1,
+      "value_eur": 141.39,
+      "pct": 11.2,
       "variants": 234
     },
     {
       "set": "Unleashed",
-      "value_eur": 112.52,
+      "value_eur": 113.21,
       "pct": 9.0,
       "variants": 205
     },
     {
       "set": "Vendetta",
-      "value_eur": 77.22,
-      "pct": 6.2,
+      "value_eur": 75.88,
+      "pct": 6.0,
       "variants": 160
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "set": "Proving Grounds",
-      "value_eur": 0.43,
+      "value_eur": 0.44,
       "pct": 0.0,
       "variants": 1
     }
@@ -58,40 +58,40 @@
   "by_rarity": [
     {
       "rarity": "Showcase",
-      "value_eur": 528.37,
-      "pct": 42.5,
+      "value_eur": 542.42,
+      "pct": 43.0,
       "variants": 18
     },
     {
       "rarity": "Rare",
-      "value_eur": 230.7,
-      "pct": 18.5,
+      "value_eur": 231.14,
+      "pct": 18.3,
       "variants": 269
     },
     {
       "rarity": "Uncommon",
-      "value_eur": 175.35,
-      "pct": 14.1,
+      "value_eur": 174.0,
+      "pct": 13.8,
       "variants": 368
     },
     {
       "rarity": "Common",
-      "value_eur": 170.02,
-      "pct": 13.7,
+      "value_eur": 171.47,
+      "pct": 13.6,
       "variants": 440
     },
     {
       "rarity": "Epic",
-      "value_eur": 139.88,
+      "value_eur": 141.33,
       "pct": 11.2,
       "variants": 38
     }
   ],
   "surplus": {
     "variants": 621,
-    "value_eur": 428.27,
-    "sale_eur": 461.83,
-    "review": 73,
+    "value_eur": 435.63,
+    "sale_eur": 456.41,
+    "review": 77,
     "rule": {
       "base": "avg7",
       "undercut_eur": 0.01,
