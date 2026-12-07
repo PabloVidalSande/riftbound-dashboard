@@ -2,32 +2,32 @@
   "by_set": [
     {
       "set": "Radiance",
-      "value_eur": 624.83,
-      "pct": 49.7,
+      "value_eur": 624.29,
+      "pct": 49.8,
       "variants": 195
     },
     {
       "set": "Origins",
-      "value_eur": 297.14,
-      "pct": 23.6,
+      "value_eur": 295.14,
+      "pct": 23.5,
       "variants": 314
     },
     {
       "set": "Spiritforged",
-      "value_eur": 139.58,
+      "value_eur": 139.23,
       "pct": 11.1,
       "variants": 234
     },
     {
       "set": "Unleashed",
-      "value_eur": 112.41,
-      "pct": 8.9,
+      "value_eur": 112.69,
+      "pct": 9.0,
       "variants": 205
     },
     {
       "set": "Vendetta",
-      "value_eur": 76.2,
-      "pct": 6.1,
+      "value_eur": 75.53,
+      "pct": 6.0,
       "variants": 160
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "set": "Proving Grounds",
-      "value_eur": 0.44,
+      "value_eur": 0.42,
       "pct": 0.0,
       "variants": 1
     }
@@ -58,39 +58,39 @@
   "by_rarity": [
     {
       "rarity": "Showcase",
-      "value_eur": 543.4,
-      "pct": 43.2,
+      "value_eur": 543.25,
+      "pct": 43.3,
       "variants": 18
     },
     {
       "rarity": "Rare",
-      "value_eur": 229.81,
-      "pct": 18.3,
+      "value_eur": 226.45,
+      "pct": 18.1,
       "variants": 269
     },
     {
+      "rarity": "Common",
+      "value_eur": 172.57,
+      "pct": 13.8,
+      "variants": 440
+    },
+    {
       "rarity": "Uncommon",
-      "value_eur": 172.02,
+      "value_eur": 171.3,
       "pct": 13.7,
       "variants": 368
     },
     {
-      "rarity": "Common",
-      "value_eur": 171.84,
-      "pct": 13.7,
-      "variants": 440
-    },
-    {
       "rarity": "Epic",
-      "value_eur": 139.94,
-      "pct": 11.1,
+      "value_eur": 140.14,
+      "pct": 11.2,
       "variants": 38
     }
   ],
   "surplus": {
     "variants": 621,
-    "value_eur": 435.34,
-    "sale_eur": 456.67,
+    "value_eur": 433.68,
+    "sale_eur": 455.02,
     "review": 73,
     "rule": {
       "base": "avg7",
