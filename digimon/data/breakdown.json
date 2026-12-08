@@ -2,7 +2,7 @@
   "by_set": [
     {
       "set": "EX-13 Chivalrous XIII",
-      "value_eur": 114.12,
+      "value_eur": 113.13,
       "pct": 100.0,
       "variants": 73
     }
@@ -10,38 +10,38 @@
   "by_rarity": [
     {
       "rarity": "SR",
-      "value_eur": 29.57,
-      "pct": 25.9,
+      "value_eur": 29.78,
+      "pct": 26.3,
       "variants": 6
     },
     {
-      "rarity": "C",
-      "value_eur": 22.27,
-      "pct": 19.5,
-      "variants": 24
-    },
-    {
       "rarity": "U",
-      "value_eur": 21.4,
-      "pct": 18.8,
+      "value_eur": 21.45,
+      "pct": 19.0,
       "variants": 21
     },
     {
+      "rarity": "C",
+      "value_eur": 21.35,
+      "pct": 18.9,
+      "variants": 24
+    },
+    {
       "rarity": "UR",
-      "value_eur": 17.77,
+      "value_eur": 17.64,
       "pct": 15.6,
       "variants": 2
     },
     {
       "rarity": "SEC",
       "value_eur": 14.65,
-      "pct": 12.8,
+      "pct": 12.9,
       "variants": 1
     },
     {
       "rarity": "R",
-      "value_eur": 8.06,
-      "pct": 7.1,
+      "value_eur": 7.86,
+      "pct": 6.9,
       "variants": 18
     },
     {
@@ -53,9 +53,9 @@
   ],
   "surplus": {
     "variants": 73,
-    "value_eur": 114.12,
-    "sale_eur": 120.88,
-    "review": 10,
+    "value_eur": 113.13,
+    "sale_eur": 119.89,
+    "review": 12,
     "rule": {
       "base": "avg7",
       "undercut_eur": 0.01,
