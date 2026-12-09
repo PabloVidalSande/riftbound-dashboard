@@ -2,7 +2,7 @@
   "by_set": [
     {
       "set": "EX-13 Chivalrous XIII",
-      "value_eur": 113.13,
+      "value_eur": 113.91,
       "pct": 100.0,
       "variants": 73
     }
@@ -10,26 +10,26 @@
   "by_rarity": [
     {
       "rarity": "SR",
-      "value_eur": 29.78,
-      "pct": 26.3,
+      "value_eur": 30.22,
+      "pct": 26.5,
       "variants": 6
     },
     {
       "rarity": "U",
       "value_eur": 21.45,
-      "pct": 19.0,
+      "pct": 18.8,
       "variants": 21
     },
     {
       "rarity": "C",
-      "value_eur": 21.35,
-      "pct": 18.9,
+      "value_eur": 21.36,
+      "pct": 18.8,
       "variants": 24
     },
     {
       "rarity": "UR",
-      "value_eur": 17.64,
-      "pct": 15.6,
+      "value_eur": 17.97,
+      "pct": 15.8,
       "variants": 2
     },
     {
@@ -53,8 +53,8 @@
   ],
   "surplus": {
     "variants": 73,
-    "value_eur": 113.13,
-    "sale_eur": 119.89,
+    "value_eur": 113.91,
+    "sale_eur": 121.05,
     "review": 12,
     "rule": {
       "base": "avg7",
