@@ -2,32 +2,32 @@
   "by_set": [
     {
       "set": "Radiance",
-      "value_eur": 629.48,
-      "pct": 50.2,
+      "value_eur": 632.77,
+      "pct": 50.4,
       "variants": 195
     },
     {
       "set": "Origins",
-      "value_eur": 289.55,
-      "pct": 23.1,
+      "value_eur": 284.96,
+      "pct": 22.7,
       "variants": 314
     },
     {
       "set": "Spiritforged",
-      "value_eur": 138.84,
-      "pct": 11.1,
+      "value_eur": 140.06,
+      "pct": 11.2,
       "variants": 234
     },
     {
       "set": "Unleashed",
-      "value_eur": 115.94,
+      "value_eur": 115.33,
       "pct": 9.2,
       "variants": 205
     },
     {
       "set": "Vendetta",
-      "value_eur": 74.1,
-      "pct": 5.9,
+      "value_eur": 74.73,
+      "pct": 6.0,
       "variants": 160
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "set": "Proving Grounds",
-      "value_eur": 0.43,
+      "value_eur": 0.51,
       "pct": 0.0,
       "variants": 1
     }
@@ -58,40 +58,40 @@
   "by_rarity": [
     {
       "rarity": "Showcase",
-      "value_eur": 543.72,
-      "pct": 43.3,
+      "value_eur": 544.25,
+      "pct": 43.4,
       "variants": 18
     },
     {
       "rarity": "Rare",
-      "value_eur": 225.67,
-      "pct": 18.0,
+      "value_eur": 223.22,
+      "pct": 17.8,
       "variants": 269
     },
     {
       "rarity": "Common",
-      "value_eur": 174.43,
-      "pct": 13.9,
+      "value_eur": 176.65,
+      "pct": 14.1,
       "variants": 440
     },
     {
       "rarity": "Uncommon",
-      "value_eur": 171.9,
-      "pct": 13.7,
+      "value_eur": 172.94,
+      "pct": 13.8,
       "variants": 368
     },
     {
       "rarity": "Epic",
-      "value_eur": 139.03,
-      "pct": 11.1,
+      "value_eur": 137.71,
+      "pct": 11.0,
       "variants": 38
     }
   ],
   "surplus": {
     "variants": 621,
-    "value_eur": 431.27,
-    "sale_eur": 447.42,
-    "review": 68,
+    "value_eur": 433.31,
+    "sale_eur": 449.19,
+    "review": 69,
     "rule": {
       "base": "avg7",
       "undercut_eur": 0.01,
