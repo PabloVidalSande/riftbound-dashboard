@@ -2,13 +2,13 @@
   "by_set": [
     {
       "set": "Welcome to Night City \u2014 Beta",
-      "value_eur": 95.62,
+      "value_eur": 95.14,
       "pct": 64.1,
       "variants": 51
     },
     {
       "set": "Welcome to Night City \u2014 Retail",
-      "value_eur": 53.52,
+      "value_eur": 53.17,
       "pct": 35.9,
       "variants": 73
     }
@@ -16,38 +16,38 @@
   "by_rarity": [
     {
       "rarity": "Iconic Rare",
-      "value_eur": 68.15,
-      "pct": 45.7,
+      "value_eur": 68.51,
+      "pct": 46.2,
       "variants": 1
     },
     {
       "rarity": "Epic",
-      "value_eur": 47.24,
-      "pct": 31.7,
+      "value_eur": 46.53,
+      "pct": 31.4,
       "variants": 7
     },
     {
       "rarity": "Secret",
-      "value_eur": 15.5,
+      "value_eur": 15.44,
       "pct": 10.4,
       "variants": 1
     },
     {
       "rarity": "Rare",
-      "value_eur": 7.52,
-      "pct": 5.0,
+      "value_eur": 7.29,
+      "pct": 4.9,
       "variants": 30
     },
     {
       "rarity": "Common",
-      "value_eur": 5.58,
+      "value_eur": 5.46,
       "pct": 3.7,
       "variants": 49
     },
     {
       "rarity": "Uncommon",
-      "value_eur": 5.15,
-      "pct": 3.5,
+      "value_eur": 5.08,
+      "pct": 3.4,
       "variants": 36
     }
   ],
