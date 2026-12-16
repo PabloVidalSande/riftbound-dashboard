@@ -2,38 +2,38 @@
   "by_set": [
     {
       "set": "Radiance",
-      "value_eur": 632.77,
-      "pct": 50.4,
+      "value_eur": 593.95,
+      "pct": 49.0,
       "variants": 195
     },
     {
       "set": "Origins",
-      "value_eur": 284.96,
-      "pct": 22.7,
+      "value_eur": 278.97,
+      "pct": 23.0,
       "variants": 314
     },
     {
       "set": "Spiritforged",
-      "value_eur": 140.06,
-      "pct": 11.2,
+      "value_eur": 139.3,
+      "pct": 11.5,
       "variants": 234
     },
     {
       "set": "Unleashed",
-      "value_eur": 115.33,
-      "pct": 9.2,
+      "value_eur": 118.48,
+      "pct": 9.8,
       "variants": 205
     },
     {
       "set": "Vendetta",
-      "value_eur": 74.73,
-      "pct": 6.0,
+      "value_eur": 75.31,
+      "pct": 6.2,
       "variants": 160
     },
     {
       "set": "Origins | Nexus Night",
       "value_eur": 3.09,
-      "pct": 0.2,
+      "pct": 0.3,
       "variants": 7
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "set": "Proving Grounds",
-      "value_eur": 0.51,
+      "value_eur": 0.46,
       "pct": 0.0,
       "variants": 1
     }
@@ -58,40 +58,40 @@
   "by_rarity": [
     {
       "rarity": "Showcase",
-      "value_eur": 544.25,
-      "pct": 43.4,
+      "value_eur": 496.6,
+      "pct": 40.9,
       "variants": 18
     },
     {
       "rarity": "Rare",
-      "value_eur": 223.22,
-      "pct": 17.8,
+      "value_eur": 225.21,
+      "pct": 18.6,
       "variants": 269
     },
     {
       "rarity": "Common",
-      "value_eur": 176.65,
-      "pct": 14.1,
+      "value_eur": 184.6,
+      "pct": 15.2,
       "variants": 440
     },
     {
       "rarity": "Uncommon",
-      "value_eur": 172.94,
-      "pct": 13.8,
+      "value_eur": 172.25,
+      "pct": 14.2,
       "variants": 368
     },
     {
       "rarity": "Epic",
-      "value_eur": 137.71,
-      "pct": 11.0,
+      "value_eur": 134.22,
+      "pct": 11.1,
       "variants": 38
     }
   ],
   "surplus": {
     "variants": 621,
-    "value_eur": 433.31,
-    "sale_eur": 449.19,
-    "review": 69,
+    "value_eur": 412.92,
+    "sale_eur": 424.99,
+    "review": 65,
     "rule": {
       "base": "avg7",
       "undercut_eur": 0.01,

@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "variant": "RAD-015-Foil",
+    "name": "Akali, Brash",
+    "set": "Radiance",
+    "rarity": "Rare",
+    "prev_price": 0.15,
+    "new_price": 2.04,
+    "delta_pct": 1260.0,
+    "recommendation": "VENDER \ud83d\udd25",
+    "url": "https://www.cardmarket.com/en/Riftbound/Products/Singles?idProduct=917220&sellerCountry=10"
+  },
+  {
+    "variant": "RAD-137a-Foil",
+    "name": "Mordekaiser, Dominating",
+    "set": "Radiance",
+    "rarity": "Showcase",
+    "prev_price": 15.38,
+    "new_price": 19.55,
+    "delta_pct": 27.1,
+    "recommendation": "VENDER \ud83d\udd25",
+    "url": "https://www.cardmarket.com/en/Riftbound/Products/Singles?idProduct=917338&sellerCountry=10"
+  }
+]
