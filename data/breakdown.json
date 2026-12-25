@@ -2,32 +2,32 @@
   "by_set": [
     {
       "set": "Radiance",
-      "value_eur": 608.63,
-      "pct": 50.2,
+      "value_eur": 607.95,
+      "pct": 50.3,
       "variants": 195
     },
     {
       "set": "Origins",
-      "value_eur": 267.13,
-      "pct": 22.0,
+      "value_eur": 264.03,
+      "pct": 21.9,
       "variants": 314
     },
     {
       "set": "Spiritforged",
-      "value_eur": 137.85,
+      "value_eur": 137.37,
       "pct": 11.4,
       "variants": 234
     },
     {
       "set": "Unleashed",
-      "value_eur": 117.24,
-      "pct": 9.7,
+      "value_eur": 116.53,
+      "pct": 9.6,
       "variants": 205
     },
     {
       "set": "Vendetta",
-      "value_eur": 74.3,
-      "pct": 6.1,
+      "value_eur": 74.86,
+      "pct": 6.2,
       "variants": 160
     },
     {
@@ -50,48 +50,48 @@
     },
     {
       "set": "Proving Grounds",
-      "value_eur": 0.6,
-      "pct": 0.0,
+      "value_eur": 0.62,
+      "pct": 0.1,
       "variants": 1
     }
   ],
   "by_rarity": [
     {
       "rarity": "Showcase",
-      "value_eur": 531.03,
-      "pct": 43.8,
+      "value_eur": 530.33,
+      "pct": 43.9,
       "variants": 18
     },
     {
       "rarity": "Rare",
-      "value_eur": 211.86,
-      "pct": 17.5,
+      "value_eur": 209.89,
+      "pct": 17.4,
       "variants": 269
     },
     {
       "rarity": "Common",
-      "value_eur": 175.99,
-      "pct": 14.5,
+      "value_eur": 176.74,
+      "pct": 14.6,
       "variants": 440
     },
     {
       "rarity": "Uncommon",
-      "value_eur": 159.74,
-      "pct": 13.2,
+      "value_eur": 158.17,
+      "pct": 13.1,
       "variants": 368
     },
     {
       "rarity": "Epic",
-      "value_eur": 133.54,
+      "value_eur": 132.64,
       "pct": 11.0,
       "variants": 38
     }
   ],
   "surplus": {
     "variants": 621,
-    "value_eur": 413.74,
-    "sale_eur": 404.14,
-    "review": 62,
+    "value_eur": 412.34,
+    "sale_eur": 402.98,
+    "review": 59,
     "rule": {
       "base": "avg7",
       "undercut_eur": 0.01,
