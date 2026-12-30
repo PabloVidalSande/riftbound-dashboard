@@ -2,31 +2,31 @@
   "by_set": [
     {
       "set": "Radiance",
-      "value_eur": 608.74,
-      "pct": 50.4,
+      "value_eur": 608.65,
+      "pct": 50.5,
       "variants": 195
     },
     {
       "set": "Origins",
-      "value_eur": 263.23,
-      "pct": 21.8,
+      "value_eur": 264.96,
+      "pct": 22.0,
       "variants": 314
     },
     {
       "set": "Spiritforged",
-      "value_eur": 135.44,
-      "pct": 11.2,
+      "value_eur": 132.81,
+      "pct": 11.0,
       "variants": 234
     },
     {
       "set": "Unleashed",
-      "value_eur": 116.53,
+      "value_eur": 115.94,
       "pct": 9.6,
       "variants": 205
     },
     {
       "set": "Vendetta",
-      "value_eur": 77.13,
+      "value_eur": 76.65,
       "pct": 6.4,
       "variants": 160
     },
@@ -58,40 +58,40 @@
   "by_rarity": [
     {
       "rarity": "Showcase",
-      "value_eur": 529.86,
+      "value_eur": 530.05,
       "pct": 43.9,
       "variants": 18
     },
     {
       "rarity": "Rare",
-      "value_eur": 210.71,
+      "value_eur": 210.31,
       "pct": 17.4,
       "variants": 269
     },
     {
       "rarity": "Common",
-      "value_eur": 173.23,
+      "value_eur": 172.19,
       "pct": 14.3,
       "variants": 440
     },
     {
       "rarity": "Uncommon",
-      "value_eur": 161.82,
+      "value_eur": 161.91,
       "pct": 13.4,
       "variants": 368
     },
     {
       "rarity": "Epic",
-      "value_eur": 132.55,
-      "pct": 11.0,
+      "value_eur": 131.65,
+      "pct": 10.9,
       "variants": 38
     }
   ],
   "surplus": {
     "variants": 621,
-    "value_eur": 412.32,
-    "sale_eur": 406.0,
-    "review": 57,
+    "value_eur": 411.28,
+    "sale_eur": 406.54,
+    "review": 59,
     "rule": {
       "base": "avg7",
       "undercut_eur": 0.01,
