@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "variant_number": "OGN-224",
+    "name": "Salvage",
+    "set": "Origins",
+    "old_usd": 1.55,
+    "new_usd": 1.94,
+    "pct": 25.2
+  }
+]

@@ -2,32 +2,32 @@
   "by_set": [
     {
       "set": "Radiance",
-      "value_eur": 608.65,
-      "pct": 50.5,
+      "value_eur": 608.49,
+      "pct": 50.6,
       "variants": 195
     },
     {
       "set": "Origins",
-      "value_eur": 264.96,
-      "pct": 22.0,
+      "value_eur": 261.69,
+      "pct": 21.8,
       "variants": 314
     },
     {
       "set": "Spiritforged",
-      "value_eur": 132.81,
-      "pct": 11.0,
+      "value_eur": 131.59,
+      "pct": 10.9,
       "variants": 234
     },
     {
       "set": "Unleashed",
-      "value_eur": 115.94,
+      "value_eur": 115.54,
       "pct": 9.6,
       "variants": 205
     },
     {
       "set": "Vendetta",
-      "value_eur": 76.65,
-      "pct": 6.4,
+      "value_eur": 78.12,
+      "pct": 6.5,
       "variants": 160
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "set": "Proving Grounds",
-      "value_eur": 0.69,
+      "value_eur": 0.7,
       "pct": 0.1,
       "variants": 1
     }
@@ -58,40 +58,40 @@
   "by_rarity": [
     {
       "rarity": "Showcase",
-      "value_eur": 530.05,
-      "pct": 43.9,
+      "value_eur": 529.85,
+      "pct": 44.1,
       "variants": 18
     },
     {
       "rarity": "Rare",
-      "value_eur": 210.31,
-      "pct": 17.4,
+      "value_eur": 208.07,
+      "pct": 17.3,
       "variants": 269
     },
     {
       "rarity": "Common",
-      "value_eur": 172.19,
-      "pct": 14.3,
+      "value_eur": 171.04,
+      "pct": 14.2,
       "variants": 440
     },
     {
       "rarity": "Uncommon",
-      "value_eur": 161.91,
+      "value_eur": 161.28,
       "pct": 13.4,
       "variants": 368
     },
     {
       "rarity": "Epic",
-      "value_eur": 131.65,
-      "pct": 10.9,
+      "value_eur": 132.3,
+      "pct": 11.0,
       "variants": 38
     }
   ],
   "surplus": {
     "variants": 621,
-    "value_eur": 411.28,
-    "sale_eur": 406.54,
-    "review": 59,
+    "value_eur": 409.89,
+    "sale_eur": 406.16,
+    "review": 58,
     "rule": {
       "base": "avg7",
       "undercut_eur": 0.01,
